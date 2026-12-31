@@ -1,12 +1,6 @@
 [
     [
-        "MyFirstEntre",
-        "Yay 1.0 is working!",
-        true
-    ],
-    [
-        "MdTest",
-        "###Hello From MD!",
-        true
+        "1.1",
+        "Hello From 1.1"
     ]
 ]
