@@ -3,7 +3,12 @@ import json
 import sys
 
 __FILE__ = "data.json"
-
+def delkey(key):
+    with open("data.json", "r") as file:
+        todos = json.load(file)
+    del todos[key]
+    with open("data.json", "w") as file:
+        json.dump(todos, file, indent=4)
 def jsondump(file,jsn):
     try:
         with open(file,"r") as fle:
@@ -77,6 +82,11 @@ def menu():
         makebckup(__FILE__,name + ".json.bak")
     elif inp == "5":
         sys.exit(0)
+    elif inp == "6":
+        for i, key in enumerate(jsnload(__FILE__)):
+            print(f"[{i + 1}] {key[0]}")
+        myinp = input(">>>")
+        delkey(myinp)
     else:
         print("Invalid!")
 if __name__ == "__main__":
