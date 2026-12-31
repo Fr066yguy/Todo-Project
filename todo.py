@@ -86,7 +86,7 @@ def menu():
         for i, key in enumerate(jsnload(__FILE__)):
             print(f"[{i + 1}] {key[0]}")
         myinp = input(">>>")
-        delkey(myinp)
+        delkey(int(myinp) - 1)
     else:
         print("Invalid!")
 if __name__ == "__main__":
