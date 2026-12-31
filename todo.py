@@ -69,7 +69,7 @@ def makebckup(file,newname):
     print("Duplecated Json File Sucessfully")
 def menu():
     print("Menu")
-    print("1 -> New\n2 -> Read\n3 -> To MD\n4 -> Make Backup")
+    print("1 -> New\n2 -> Read\n3 -> To MD\n4 -> Make Backup\n5 -> Exit\n6 -> Deleate")
     inp = input(">>>")
     if inp == "1":
         ne()
